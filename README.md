@@ -92,3 +92,8 @@ Stopped machine: myvm
 Cleaning up data directory for vm: myvm
 Deleted machine: myvm
 ```
+
+## Known Limitation
+
+`--ssh-agent` is not supported because the script executes `/usr/sbin/sshd -D`.
+

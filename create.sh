@@ -9,6 +9,7 @@ SMOLFILE=$(mktemp)
 cat > "${SMOLFILE}" <<EOF
 image = "alpine"
 net = true
+workdir = "/root"
 cmd = ["sh", "-c", "apk add --no-cache openssh git github-cli; ssh-keygen -A; mkdir -p /run/sshd /root/.ssh; chmod 700 /root/.ssh; echo 'PermitRootLogin yes' >> /etc/ssh/sshd_config; /usr/sbin/sshd -D"]
 
 [dev]
